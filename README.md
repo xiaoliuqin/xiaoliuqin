@@ -44,7 +44,7 @@
 #### ⚡ 数据 · Stats
 
 <!-- stats-summary:start -->
-2024 年 10 月加入 GitHub，目前有 **3** 个公开仓库。<br/><sub>I joined GitHub in **October 2024** and haven't published any public project yet — collecting what I learn first.</sub>
+2024 年 10 月加入 GitHub，暂时还没有公开项目，先把学到的东西攒起来。<br/><sub>I joined GitHub in **October 2024** and haven't published any public project yet — collecting what I learn first.</sub>
 <!-- stats-summary:end -->
 
 <details open>
