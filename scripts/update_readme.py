@@ -199,7 +199,8 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
         print(text)
         return 0
-    readme_path.write_text(text, encoding="utf-8")
+    with readme_path.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
     print(f"README updated: {len(projects)} public project(s), {len(starred)} starred repos seen.")
     return 0
 
