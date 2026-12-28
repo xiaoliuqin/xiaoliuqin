@@ -14,7 +14,7 @@
   stats-summary · public-repos · recent-public-activity · recent-stars
   Their wording lives in scripts/update_readme.py — edit there, not in the markers.
 
-  ✏️ 待填：把 you@example.com 换成你的邮箱（共 4 处）。
+  ✏️ 待填：把 you@example.com 换成你的邮箱（正文共 6 处）。
 -->
 
 <!-- ============ 1. HERO · orhun-style ============ -->
