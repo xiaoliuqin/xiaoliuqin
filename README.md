@@ -32,9 +32,9 @@
 
 <!-- ============ 2. CONNECT · MrStanDu33-style ============ -->
 <p>
-  📣 <b>Want to connect?</b> Email me at <a href="mailto:you@example.com">you@example.com</a><br/>
-  📣 <b>想联系我？</b> 欢迎发邮件给我：<a href="mailto:you@example.com">you@example.com</a><br/>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/e%E2%80%91mail-D14836.svg?style=for-the-badge&logo=GMail&logoColor=white" alt="Email"/></a>
+  📣 <b>Want to connect?</b> Email me at <a href="mailto:18707304159@163.com">18707304159@163.com</a><br/>
+  📣 <b>想联系我？</b> 欢迎发邮件给我：<a href="mailto:18707304159@163.com">18707304159@163.com</a><br/>
+  <a href="mailto:18707304159@163.com"><img src="https://img.shields.io/badge/e%E2%80%91mail-D14836.svg?style=for-the-badge&logo=GMail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/xiaoliuqin"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
