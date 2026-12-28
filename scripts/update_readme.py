@@ -92,15 +92,14 @@ def build_stats_summary(profile: dict, projects: list[dict]) -> str:
             f"I joined GitHub in **{en_date}** and haven't published any public project yet "
             "— collecting what I learn first."
         )
-    return f"{zh}<br/><sub>{en}</sub>"
+    # Prose rule: English line first, Chinese line second, same style.
+    return f"{en}<br/>{zh}"
 
 
 def build_repo_table(projects: list[dict], user: str) -> str:
-    lines = ["| 仓库 · Repository | 简介 · Description |", "| --- | --- |"]
+    lines = ["| Repository | Description |", "| --- | --- |"]
     if not projects:
-        lines.append(
-            "| — | 还没有公开项目，正在攒<br/><sub>No public projects yet — coming soon</sub> |"
-        )
+        lines.append("| — | No public projects yet — coming soon |")
         return "\n".join(lines)
 
     for r in projects[:MAX_TABLE_ROWS]:
@@ -117,15 +116,14 @@ def build_repo_table(projects: list[dict], user: str) -> str:
 
     if len(projects) > MAX_TABLE_ROWS:
         lines.append(
-            f"| … | 更多见 [GitHub 仓库列表](https://github.com/{user}?tab=repositories)"
-            "<br/><sub>See all repositories on GitHub</sub> |"
+            f"| … | See all repositories on [GitHub](https://github.com/{user}?tab=repositories) |"
         )
     return "\n".join(lines)
 
 
 def build_activity(projects: list[dict]) -> str:
     if not projects:
-        return "- 暂时还没有公开项目 · <sub>No public repositories yet</sub>"
+        return "- No public projects yet"
     out = []
     for r in projects[:MAX_ACTIVITY]:
         desc = one_line(r.get("description"))
@@ -139,7 +137,7 @@ def build_activity(projects: list[dict]) -> str:
 
 def build_stars(starred: list[dict]) -> str:
     if not starred:
-        return "- 还没有标星项目 · <sub>No starred repositories yet</sub>"
+        return "- No starred repositories yet"
     out = []
     for r in starred[:MAX_STARS]:
         desc = one_line(r.get("description"))
