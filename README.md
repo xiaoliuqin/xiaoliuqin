@@ -13,7 +13,7 @@
 <!-- ============ 1. HERO · orhun-style ============ -->
 <img align="left" width="120" height="120" src="https://github.com/xiaoliuqin.png?size=240" alt="xiaoliuqin" />
 
-### Hey! 👾 I'm **xiaoliuqin**.
+### Hey! 🥳 I'm **xiaoliuqin**.
 
 > Learn · Build · Share
 
