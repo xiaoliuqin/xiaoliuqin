@@ -93,7 +93,7 @@
 #### ⚡ Stats
 
 <!-- stats-summary:start -->
-I joined GitHub in **October 2024** — my first public repositories are on the way.<br/>2024 年 10 月加入 GitHub，公开仓库还在准备中，第一个项目很快就来。
+I joined GitHub in **October 2024** and currently have **1** public projects. I'm using this space to learn in public and build one project at a time.<br/>2024 年 10 月加入 GitHub，目前有 **1** 个公开项目。我把这里当作公开学习的角落，一次专注做好一个项目。
 <!-- stats-summary:end -->
 
 <details open>
@@ -102,7 +102,7 @@ I joined GitHub in **October 2024** — my first public repositories are on the 
 <!-- public-repos:start -->
 | Repository | Description |
 | --- | --- |
-| — | First public project coming soon |
+| [TravelAnalysis](https://github.com/xiaoliuqin/TravelAnalysis) | 毕设作品<br/><sub>JavaScript · Updated 2026-12-28</sub> |
 <!-- public-repos:end -->
 
 </details>
