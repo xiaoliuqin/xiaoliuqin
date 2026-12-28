@@ -9,6 +9,12 @@
   Facts reflect the public GitHub profile as of 2026-12-28.
   The placeholder version is kept in README.template.md.
 
+  Auto-generated blocks (refreshed by .github/workflows/update-readme.yml
+  every 6 hours and on demand):
+  · stats-summary · public-repos · recent-public-activity · recent-stars
+  Edit scripts/update_readme.py to change their wording instead of editing
+  inside the <!-- name:start/end --> markers by hand.
+
   ✏️ 待填：把 you@example.com 换成你的邮箱（全文共 4 处）。
 -->
 
@@ -37,16 +43,18 @@
 <!-- ============ 3. STATS · orhun-style ============ -->
 #### ⚡ 数据 · Stats
 
-2024 年 10 月加入 GitHub，目前有 **3** 个公开仓库。我把这里当作公开学习的角落，一次专注做好一个项目。<br/><sub>I joined GitHub in **October 2024** and currently have **3** public repositories. I'm using this space to learn in public and build one project at a time.</sub>
+<!-- stats-summary:start -->
+2024 年 10 月加入 GitHub，暂时还没有公开项目，先把学到的东西攒起来。<br/><sub>I joined GitHub in **October 2024** and haven't published any public project yet — collecting what I learn first.</sub>
+<!-- stats-summary:end -->
 
 <details open>
 <summary>公开仓库 · Public repositories</summary>
 
+<!-- public-repos:start -->
 | 仓库 · Repository | 简介 · Description |
 | --- | --- |
-| [JAVA](https://github.com/xiaoliuqin/JAVA) | Java 博客系统<br/><sub>A Java blog system</sub> |
-| [ds](https://github.com/xiaoliuqin/ds) | 电商项目<br/><sub>An e-commerce project</sub> |
-| [moxinTeam](https://github.com/xiaoliuqin/moxinTeam) | 最新的公开仓库<br/><sub>Newest public repository</sub> |
+| — | 还没有公开项目，正在攒<br/><sub>No public projects yet — coming soon</sub> |
+<!-- public-repos:end -->
 
 </details>
 
@@ -55,8 +63,8 @@
 
 | 分类 · Category | 内容 · What |
 | --- | --- |
-| **在做 · Building** | [JAVA](https://github.com/xiaoliuqin/JAVA) – Java 博客系统<br/><sub>A Java blog system</sub> |
-| **刚起步 · Starting** | [ds](https://github.com/xiaoliuqin/ds) – 电商项目<br/><sub>An e-commerce project</sub> |
+| **在做 · Building** | Java 博客系统 —— 在做了，还没公开<br/><sub>A Java blog system — in progress, not public yet</sub> |
+| **刚起步 · Starting** | 电商项目 —— 刚起步，还没公开<br/><sub>An e-commerce project — just getting started, not public yet</sub> |
 | **在学 · Exploring** | 跟着 [LangChain4j for Beginners](https://github.com/microsoft/LangChain4j-for-Beginners) 学 AI 应用，也在了解云工具和电商系统。<br/><sub>Learning AI applications with LangChain4j for Beginners, plus cloud tools and e-commerce systems.</sub> |
 | **标星 · Starred** | 持续关注的开源项目，从 [Awesome Cloudflare](https://github.com/zhuima/awesome-cloudflare) 到 [CoreShop](https://github.com/jianweie/CoreShop)。<br/><sub>Open-source projects I'm keeping an eye on, from Awesome Cloudflare to CoreShop.</sub> |
 | **其他 · Elsewhere** | [GitHub](https://github.com/xiaoliuqin) · [邮箱 · Email](mailto:you@example.com) |
@@ -64,16 +72,14 @@
 <!-- ============ 5. ACTIVITY LISTS · maximousblk-style ============ -->
 ### 👷 看看我现在在做什么 · Check out what I'm currently working on
 <!-- recent-public-activity:start -->
-- [xiaoliuqin/JAVA](https://github.com/xiaoliuqin/JAVA) — Java 博客系统（A Java blog system）
-- [xiaoliuqin/ds](https://github.com/xiaoliuqin/ds) — 电商项目（An e-commerce project）
-- [xiaoliuqin/moxinTeam](https://github.com/xiaoliuqin/moxinTeam) — 最新的公开仓库（Newest public repository）
+- 暂时还没有公开项目 · <sub>No public repositories yet</sub>
 <!-- recent-public-activity:end -->
 
 ### ⭐ 最近标星 · Recent Stars
 <!-- recent-stars:start -->
-- [microsoft/LangChain4j-for-Beginners](https://github.com/microsoft/LangChain4j-for-Beginners) — 用 LangChain4j 做 AI 应用的入门课程，从简单对话到 AI Agent（A course for AI applications with LangChain4j, from simple chat to AI agents）
-- [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) — Cloudflare 工具、开源项目、指南与博客的精选合集（A curated list of Cloudflare tools, open-source projects, guides, blogs, and other resources）
-- [jianweie/CoreShop](https://github.com/jianweie/CoreShop) — 基于 ASP.NET Core 与 Uni-App 的跨平台电商系统，覆盖商品、订单、营销与售后（A cross-platform e-commerce system built with ASP.NET Core and Uni-App, covering products, orders, marketing, and after-sales flows）
+- [microsoft/LangChain4j-for-Beginners](https://github.com/microsoft/LangChain4j-for-Beginners) — A course for AI applications with LangChain4j from simple chat to AI agents.
+- [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) — ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides…
+- [jianweie/CoreShop](https://github.com/jianweie/CoreShop) — 基于 Asp.Net Core 9.0、Uni-App开发，支持可视化布局的小程序商城系统，前后端分离，支持分布式部署，跨平台运行，拥有分销、代理、团购、拼团、秒杀、直播、优惠券、自定义表单等众多营销功能…
 <!-- recent-stars:end -->
 
 ---
