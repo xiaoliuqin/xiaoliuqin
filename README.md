@@ -13,9 +13,7 @@
   every 6 hours and on demand):
   · stats-summary · public-repos · recent-public-activity · recent-stars
   Edit scripts/update_readme.py to change their wording instead of editing
-  inside the <!-- name:start/end --> markers by hand.
-
--->
+  inside the <!-- name:start/end --> 
 
 <!-- ============ 1. HERO · orhun-style ============ -->
 <img align="left" width="120" height="120" src="https://github.com/xiaoliuqin.png?size=240" alt="xiaoliuqin" />
