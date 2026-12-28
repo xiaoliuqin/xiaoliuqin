@@ -80,34 +80,6 @@
 | **Cloud** | Deploying personal projects on Alibaba Cloud with the Baota panel |
 | **Open to** | Internships and entry-level roles in AI application development, full-stack development, ERP implementation, IT / digital operations, and development & testing |
 
-<!-- ============ 5. PROJECTS & AWARDS ============ -->
-#### 🏆 Projects & Awards
-
-##### OfferGo — AI career planning platform
-
-*Feb 2026 – May 2026 · Core member · Vue 3 · Naive UI · Vite · RESTful API*
-
-An AI career-planning platform that combines large language models with a knowledge graph to cover resume parsing, job matching and career-path planning in one flow.
-
-- Built the user-facing pages with Vue 3 and Naive UI, including the core views, Vite build setup and route configuration.
-- Integrated RESTful APIs for job-matching and path-planning data, connecting the front end and the back end into one working flow.
-- Contributed to the high-level design and wrote the technical solution documents.
-- Resume diagnosis and job recommendation ran reliably in the delivered platform.
-- 🏅 **Award:** China College Student Service Outsourcing Innovation and Entrepreneurship Competition — National Third Prize (Class A)
-
-##### Smart Campus Life Service Platform
-
-*Jul 2025 – Oct 2025 · Project lead · CodeWave · Coze · H5*
-
-A low-code smart campus platform pairing a PC admin console with an H5 mobile app, covering the campus community, activity center, errands and an AI assistant.
-
-- Mapped business processes and helped refine the feature design during requirements analysis.
-- Defined the user, activity and order data structures and built the database relational model.
-- Built pages and workflows on the CodeWave low-code platform and supported integration testing.
-- Configured Coze knowledge bases and workflows to deliver the core AI Q&A feature.
-- All core modules shipped, with the PC and H5 ends working together smoothly.
-- 🏅 **Award:** China Mobile Cup · 1st Zhejiang Provincial College Student Artificial Intelligence Competition — Provincial Second Prize (Class A)
-
 <!-- ============ 6. STATS · orhun-style ============ -->
 #### ⚡ Stats
 
