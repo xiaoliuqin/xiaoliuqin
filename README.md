@@ -3,15 +3,15 @@
   ============================================================
   Layout sources:
   · orhun        — hero, stats, repository table, "What am I working on?", footer
-  · maximousblk  — emoji section headings + activity lists
-  · MrStanDu33   — "Want to connect?" for-the-badge link row
+  · maximousblk  — emoji section headings
+  · MrStanDu33   — "Want to connect?" for-the-badge link row, compact skill strip
 
   Bilingual rule:
-  · Bio lines: English line first, Chinese line second, same style.
-  · Data blocks (tables, badges, project entries): English only.
+  · Prose lines: English line first, Chinese line second, same style.
+  · Data blocks (tables, badges): English labels only.
 
   Auto-generated blocks (refreshed by .github/workflows/update-readme.yml):
-  stats-summary · public-repos · recent-stars
+  stats-summary · public-repos
   Their wording lives in scripts/update_readme.py — edit there, not in the markers.
 -->
 
@@ -62,7 +62,7 @@
 <!-- ============ 3. CONNECT · MrStanDu33-style ============ -->
 <p>
   📣 <b>Want to connect?</b> Email me at <a href="mailto:18707304159@163.com">18707304159@163.com</a><br/>
-  📣 <b>想联系我？</b> 欢迎发邮件给我：<a href="mailto:18707304159@163.com">18707304159@163.com</a><br/>
+  <b>想联系我？</b> 欢迎发邮件给我：<a href="mailto:18707304159@163.com">18707304159@163.com</a><br/>
   <a href="mailto:18707304159@163.com"><img src="https://img.shields.io/badge/e%E2%80%91mail-D14836.svg?style=for-the-badge&logo=GMail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/xiaoliuqin"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
@@ -79,6 +79,15 @@
 | **Based in** | Zhejiang, China |
 | **Cloud** | Deploying personal projects on Alibaba Cloud with the Baota panel |
 | **Open to** | Internships and entry-level roles in AI application development, full-stack development, ERP implementation, IT / digital operations, and development & testing |
+
+<!-- ============ 5. PROJECTS · short code summaries ============ -->
+#### 📦 Projects
+
+| Project | Code in brief |
+| --- | --- |
+| **OfferGo** | Vue 3 pages and RESTful API integration for resume parsing and job matching.<br/>Vue 3 页面开发与 RESTful API 联调，支撑简历解析与岗位匹配。 |
+| **Smart Campus Life Service Platform** | CodeWave low-code pages and workflows, with Coze powering the AI Q&A.<br/>CodeWave 低代码页面流程搭建，Coze 知识库实现 AI 问答。 |
+| **Graduation project** | In progress — code will be published here once it is ready.<br/>毕业设计开发中，完成后开源到 GitHub。 |
 
 <!-- ============ 6. STATS · orhun-style ============ -->
 #### ⚡ Stats
@@ -98,18 +107,9 @@ I joined GitHub in **October 2024** — my first public repositories are on the 
 
 </details>
 
-<!-- ============ 7. RECENT STARS · maximousblk-style ============ -->
-#### ⭐ Recent Stars
-
-<!-- recent-stars:start -->
-- [microsoft/LangChain4j-for-Beginners](https://github.com/microsoft/LangChain4j-for-Beginners) — A course for AI applications with LangChain4j from simple chat to AI agents.
-- [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) — ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides…
-- [jianweie/CoreShop](https://github.com/jianweie/CoreShop) — 基于 Asp.Net Core 9.0、Uni-App开发，支持可视化布局的小程序商城系统，前后端分离，支持分布式部署，跨平台运行，拥有分销、代理、团购、拼团、秒杀、直播、优惠券、自定义表单等众多营销功能…
-<!-- recent-stars:end -->
-
 ---
 
-<!-- ============ 8. FOOTER · orhun-style ============ -->
+<!-- ============ 7. FOOTER · orhun-style ============ -->
 ✨ Thanks for stopping by!<br/>✨ 感谢来访！
 
 <div align="right">

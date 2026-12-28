@@ -10,9 +10,9 @@ Each dynamic block is delimited by HTML comments:
 Blocks handled here:
   stats-summary           one-line bilingual stats (join date + public project count)
   public-repos            markdown table of public repositories
-  recent-stars            list of the most recently starred repositories
 Optional blocks (skipped when absent):
   recent-public-activity  list of the most recently pushed repositories
+  recent-stars            list of the most recently starred repositories
 
 Run it by hand:
     GITHUB_TOKEN=... python scripts/update_readme.py [--dry-run]
@@ -173,7 +173,6 @@ def main() -> int:
 
     profile = gh(f"/users/{user}", token, user)
     repos = gh(f"/users/{user}/repos?per_page=100&sort=pushed", token, user)
-    starred = gh(f"/users/{user}/starred?per_page=30&sort=created", token, user)
 
     # Public projects = public repos minus the profile repo itself and forks.
     projects = [
@@ -189,7 +188,12 @@ def main() -> int:
     text = replace_block(text, "stats-summary", build_stats_summary(profile, projects))
     text = replace_block(text, "public-repos", build_repo_table(projects, user))
     text = replace_block(text, "recent-public-activity", build_activity(projects))
-    text = replace_block(text, "recent-stars", build_stars(starred))
+    if "<!-- recent-stars:start -->" in text:
+        starred = gh(f"/users/{user}/starred?per_page=30&sort=created", token, user)
+        text = replace_block(text, "recent-stars", build_stars(starred))
+        seen_stars = len(starred)
+    else:
+        seen_stars = 0
 
     if text == original:
         print("README already up to date.")
@@ -200,7 +204,7 @@ def main() -> int:
         return 0
     with readme_path.open("w", encoding="utf-8", newline="\n") as fh:
         fh.write(text)
-    print(f"README updated: {len(projects)} public project(s), {len(starred)} starred repos seen.")
+    print(f"README updated: {len(projects)} public project(s), {seen_stars} starred repos seen.")
     return 0
 
 
