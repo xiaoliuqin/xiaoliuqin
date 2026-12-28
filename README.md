@@ -15,13 +15,12 @@
   Edit scripts/update_readme.py to change their wording instead of editing
   inside the <!-- name:start/end --> markers by hand.
 
-  ✏️ 待填：把 you@example.com 换成你的邮箱（全文共 4 处）。
 -->
 
 <!-- ============ 1. HERO · orhun-style ============ -->
 <img align="left" width="120" height="120" src="https://github.com/xiaoliuqin.png?size=240" alt="xiaoliuqin" />
 
-### 你好！🥳 我是 **xiaoliuqin** · <sub>Hey! I'm xiaoliuqin.</sub>
+### 你好！🥳 我是 **AriaDeng** · <sub>Hey! I'm AriaDeng.</sub>
 
 > 学习 · 构建 · 分享　｜　Learn · Build · Share
 
@@ -33,7 +32,7 @@
 
 <!-- ============ 2. CONNECT · MrStanDu33-style ============ -->
 <p>
-  📣 <b>想联系我？· Want to connect?</b> 欢迎发邮件到 · Email me at <a href="mailto:you@example.com">you@example.com</a><br/>
+  📣 <b>想联系我？· Want to connect?</b> 欢迎发邮件给我 · Email me <br/>
   <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/e%E2%80%91mail-D14836.svg?style=for-the-badge&logo=GMail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/xiaoliuqin"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
