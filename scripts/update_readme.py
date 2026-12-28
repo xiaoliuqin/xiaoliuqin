@@ -10,8 +10,9 @@ Each dynamic block is delimited by HTML comments:
 Blocks handled here:
   stats-summary           one-line bilingual stats (join date + public project count)
   public-repos            markdown table of public repositories
-  recent-public-activity  list of the most recently pushed repositories
   recent-stars            list of the most recently starred repositories
+Optional blocks (skipped when absent):
+  recent-public-activity  list of the most recently pushed repositories
 
 Run it by hand:
     GITHUB_TOKEN=... python scripts/update_readme.py [--dry-run]
@@ -87,11 +88,11 @@ def build_stats_summary(profile: dict, projects: list[dict]) -> str:
             "I'm using this space to learn in public and build one project at a time."
         )
     else:
-        zh = f"{zh_date}加入 GitHub，暂时还没有公开项目，先把学到的东西攒起来。"
         en = (
-            f"I joined GitHub in **{en_date}** and haven't published any public project yet "
-            "— collecting what I learn first."
+            f"I joined GitHub in **{en_date}** — "
+            "my first public repositories are on the way."
         )
+        zh = f"{zh_date}加入 GitHub，公开仓库还在准备中，第一个项目很快就来。"
     # Prose rule: English line first, Chinese line second, same style.
     return f"{en}<br/>{zh}"
 
@@ -99,7 +100,7 @@ def build_stats_summary(profile: dict, projects: list[dict]) -> str:
 def build_repo_table(projects: list[dict], user: str) -> str:
     lines = ["| Repository | Description |", "| --- | --- |"]
     if not projects:
-        lines.append("| — | No public projects yet — coming soon |")
+        lines.append("| — | First public project coming soon |")
         return "\n".join(lines)
 
     for r in projects[:MAX_TABLE_ROWS]:
@@ -152,7 +153,7 @@ def replace_block(text: str, name: str, body: str) -> str:
         re.S,
     )
     if not pattern.search(text):
-        print(f"[warn] block '{name}' not found in README, skipped", file=sys.stderr)
+        # Blocks are optional: a README may drop a section without breaking the run.
         return text
     return pattern.sub(lambda m: m.group(1) + body + m.group(2), text, count=1)
 
