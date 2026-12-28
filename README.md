@@ -22,7 +22,7 @@
 
 > Learn · Build · Share<br/>学习 · 构建 · 分享
 
-🎓 Undergraduate student in Zhejiang, China — learning by building full-stack and AI projects.<br/>🎓 在浙江读书的大学生，一边做全栈和 AI 项目，一边把学到的东西用起来。
+🎓 Undergraduate student in Zhejiang, China — learning by building full-stack and AI projects.<br/>我是浙江在读大学生，一边做全栈和 AI 项目，一边把学到的东西用起来。
 
 🎯 Career interests: AI application development and full-stack development.<br/>🎯 求职方向：AI 应用开发、全栈开发。
 
